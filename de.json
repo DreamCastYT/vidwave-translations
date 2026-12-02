@@ -1130,5 +1130,8 @@
     "{n} year ago|{n} years ago": [
         "vor {n} Jahr",
         "vor {n} Jahren"
-    ]
+    ],
+    "Administrator Sign-in": "Administrator-Anmeldung",
+    "Confirm your account to access administration tools.": "Bestätige dein Konto, um auf die Verwaltungswerkzeuge zuzugreifen.",
+    "Administration": "Verwaltung"
 }
